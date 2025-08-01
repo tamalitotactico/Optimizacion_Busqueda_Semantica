@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Buscador Semántico</title>
+    <style>
+        body { font-family: sans-serif; max-width: 600px; margin: auto; padding: 40px; }
+        input[type=text] { width: 100%; padding: 10px; font-size: 16px; }
+        button { padding: 10px 20px; font-size: 16px; margin-top: 10px; }
+        .resultado { margin-top: 20px; padding: 10px; border-bottom: 1px solid #ccc; }
+        .distancia { font-size: 12px; color: gray; }
+    </style>
+</head>
+<body>
+    <h1>Buscador Semántico</h1>
+    <form method="POST">
+        <input type="text" name="query" placeholder="Escribe tu búsqueda..." value="{{ query }}">
+        <button type="submit">Buscar</button>
+    </form>
+
+    {% if resultados %}
+        <p><strong>Tiempo de búsqueda:</strong> {{ tiempo }} ms</p>
+        <div>
+            {% for r in resultados %}
+                <div class="resultado">
+                    <strong>{{ r.nombre }}</strong><br>
+                    Categoría: {{ r.categoria }}<br>
+                    Precio: S/. {{ r.precio }}<br>
+                    Stock: {{ r.stock }}<br>
+                    <span class="distancia">Distancia: {{ r.distancia }}</span>
+                </div>
+            {% endfor %}
+        </div>
+    {% endif %}
+</body>
+</html>

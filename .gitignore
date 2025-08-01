@@ -1,0 +1,52 @@
+# Entorno virtual
+venv/
+.env
+*.env
+
+# Archivos de Python bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Archivos de configuración de herramientas
+*.log
+*.sqlite3
+*.db
+
+# Archivos de Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Carpeta de VSCode y otros IDEs
+.vscode/
+.idea/
+
+# Archivos temporales del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Datos grandes o binarios innecesarios
+*.bin
+*.ckpt
+*.h5
+*.pt
+*.pth
+*.npy
+*.npz
+*.mp4
+*.wav
+
+# Subidas accidentales
+*.dll
+*.lib
+*.so
+*.exe
+
+# Evitar subir datasets o modelos locales
+data/
+datasets/
+models/
+checkpoints/
+
+# Git filter-repo backup (si usaste git filter-repo)
+.git-rewrite/
